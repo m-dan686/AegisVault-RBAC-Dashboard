@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#1E0B36"/>
+  <path d="M0 0h620L0 620V0Z" fill="#3B0764"/>
+  <path d="M1600 0h-470l470 470V0Z" fill="#4C1D95" fill-opacity=".8"/>
+  <path d="M0 1000V760L760 0h180L0 940v60ZM470 1000h180L1600 50v180L650 1000H470ZM1050 1000h180l370-370v180l-190 190h-360Z" fill="#4C1D95" fill-opacity=".56"/>
+  <path d="M0 760 760 0M0 940 940 0M470 1000 1600 50M650 1000 1600 200M1050 1000l550-550M1230 1000l370-370" stroke="#C4B5FD" stroke-opacity=".28" stroke-width="3"/>
+  <path d="M140 840V600c0-105 85-190 190-190s190 85 190 190v240M260 840V610c0-39 31-70 70-70s70 31 70 70v230" stroke="#DDD6FE" stroke-opacity=".38" stroke-width="8"/>
+  <path d="m1010 270 135-78 135 78v156l-135 78-135-78V270Z" fill="#9F1239" fill-opacity=".72"/>
+  <path d="m1145 192 135 78v156l-135 78" stroke="#FDA4AF" stroke-opacity=".85" stroke-width="5"/>
+  <circle cx="1145" cy="348" r="24" fill="#FFE4E6"/>
+  <path d="M1145 372v48" stroke="#FFE4E6" stroke-width="12"/>
+  <path d="M720 760h640M800 820h560M880 880h480" stroke="#A78BFA" stroke-opacity=".35" stroke-width="3"/>
+</svg>

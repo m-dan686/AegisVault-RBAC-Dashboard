@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+target/
+.env
+.env.local
+application-local.yml
+backend/src/main/resources/application-local.yml
+*.log
+.DS_Store
+Thumbs.db
+.github/modernize/.runtime/

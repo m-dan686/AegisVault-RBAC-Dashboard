@@ -1,0 +1,42 @@
+﻿@import "tailwindcss";
+
+:root {
+  font-family: "Times New Roman", Times, serif;
+  color: #1E1B4B;
+  background-color: #FAF8FC;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background-color: #FAF8FC;
+  color: #1E1B4B;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@layer base {
+  html,
+  body,
+  *,
+  input,
+  button,
+  select,
+  textarea,
+  table,
+  th,
+  td,
+  code,
+  pre {
+    font-family: "Times New Roman", Times, serif !important;
+  }
+}

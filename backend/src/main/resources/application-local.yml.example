@@ -1,0 +1,9 @@
+# Copy to application-local.yml (gitignored) to configure local credentials
+spring:
+  datasource:
+    username: root
+    password: your_mysql_password
+
+app:
+  jwt:
+    secret: replace-with-a-secure-random-secret-at-least-32-characters-long
